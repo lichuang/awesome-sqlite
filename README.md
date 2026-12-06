@@ -106,3 +106,4 @@
 * [torymur/sqlite-repr: Visual representation of on-disk database file format used by all releases of SQLite since version 3.0.0.](https://github.com/torymur/sqlite-repr)
 * [huynhtanan/amazon-bestsellers-tracker: Python tracker that snapshots Amazon Best Sellers across 17 country stores into SQLite, with example SQL diff queries for rank jumps and new entries.](https://github.com/huynhtanan/amazon-bestsellers-tracker)
 * [huynhtanan/walmart-deals-tracker: Python tracker that watches Walmart Rollback-only deals and stores daily snapshots in SQLite, with SQL queries for price drops and first-party vs marketplace filtering.](https://github.com/huynhtanan/walmart-deals-tracker)
+* [nicklaunches/youtube-advanced-suite: Local-first, unofficial YouTube channel analytics that captures your own YouTube Studio data into a SQLite history, with a local dashboard, CSV/JSON/NDJSON export and a read-only MCP server.](https://github.com/nicklaunches/youtube-advanced-suite)
