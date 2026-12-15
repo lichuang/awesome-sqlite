@@ -2,6 +2,7 @@
 
 ## forks
 
+* [recursive-ai-oss/onelite-csharp: OneLite is an embedded SQL database in pure C# that reads and writes SQLite files, with no native library.](https://github.com/recursive-ai-oss/onelite-csharp)
 * [Tencent/wcdb: WCDB is a cross-platform database framework developed by WeChat.](https://github.com/Tencent/wcdb)
 * [tursodatabase/libsql: libSQL is a fork of SQLite that is both Open Source, and Open Contributions.](https://github.com/tursodatabase/libsql)
 * [tursodatabase/limbo: Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.](https://github.com/tursodatabase/limbo)
