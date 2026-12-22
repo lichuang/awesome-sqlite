@@ -106,3 +106,7 @@
 * [torymur/sqlite-repr: Visual representation of on-disk database file format used by all releases of SQLite since version 3.0.0.](https://github.com/torymur/sqlite-repr)
 * [huynhtanan/amazon-bestsellers-tracker: Python tracker that snapshots Amazon Best Sellers across 17 country stores into SQLite, with example SQL diff queries for rank jumps and new entries.](https://github.com/huynhtanan/amazon-bestsellers-tracker)
 * [huynhtanan/walmart-deals-tracker: Python tracker that watches Walmart Rollback-only deals and stores daily snapshots in SQLite, with SQL queries for price drops and first-party vs marketplace filtering.](https://github.com/huynhtanan/walmart-deals-tracker)
+
+## servers
+
+* [vski: VSKI is a backend server on SQLite -- typed collections, property graphs, full-text (FTS5) and vector search (sqlite-vec) with hybrid ranking, realtime WebSocket subscriptions, durable workflows, cron, webhooks, and rule-based auth, in one Go binary.](https://vski.sh/x/platform)
