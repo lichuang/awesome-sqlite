@@ -106,3 +106,4 @@
 * [torymur/sqlite-repr: Visual representation of on-disk database file format used by all releases of SQLite since version 3.0.0.](https://github.com/torymur/sqlite-repr)
 * [huynhtanan/amazon-bestsellers-tracker: Python tracker that snapshots Amazon Best Sellers across 17 country stores into SQLite, with example SQL diff queries for rank jumps and new entries.](https://github.com/huynhtanan/amazon-bestsellers-tracker)
 * [huynhtanan/walmart-deals-tracker: Python tracker that watches Walmart Rollback-only deals and stores daily snapshots in SQLite, with SQL queries for price drops and first-party vs marketplace filtering.](https://github.com/huynhtanan/walmart-deals-tracker)
+* [NyxSynth/nyxsynth-mcp: Zero-dependency MIT Python 3.12 MCP server and HTTP 402 SDK using SQLite WAL for crash-safe AI agent spend limits and idempotent payment reservations.](https://github.com/NyxSynth/nyxsynth-mcp)
