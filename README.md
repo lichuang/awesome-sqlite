@@ -19,6 +19,7 @@
 * [aergoio/aergolite: AergoLite: Trustless SQLite Replication](https://github.com/aergoio/aergolite)
 * [powersync-ja/powersync-sqlite-core: PowerSync SQLite Extension](https://github.com/powersync-ja/powersync-sqlite-core)
 * [maxpert/marmot: A distributed SQLite replicator built on top of NATS](https://github.com/maxpert/marmot)
+* [Maffiay/backupgrid: Zero-dependency self-hosted multi-vendor backup audit monitor built on Node.js 24 native `node:sqlite` with WAL-safe online `node:sqlite` `backup()` snapshots and silent 0 KB failure detection.](https://github.com/Maffiay/backupgrid)
 
 ## distribute
 
