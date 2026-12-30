@@ -50,6 +50,7 @@
 * [outerbase/studio: A lightweight Database GUI in your browser. It supports connecting to Postgres, MySQL, and SQLite.](https://github.com/outerbase/studio)
 * [oliverjessner/sqlite-hub: ⚡️ A cyberpunk inspired management app for sqlite](https://github.com/oliverjessner/sqlite-hub)
 * [achi777/db-tool: DBTool - free open-source desktop client for SQLite, PostgreSQL, MySQL, MariaDB, Oracle and SQL Server. Visual query builder, schema designer, editable grid. Linux, macOS, Windows.](https://github.com/achi777/db-tool)
+* [Liebreich-Software/zerosqlite: Zero-dependency pure-JS SQLite 3 binary page/B-tree reader for VS Code/Open VSX (free unlimited-size read-only browsing, no WASM/SQL engine), schema diff, and masked PII/secret SARIF 2.1.0 CLI/GitHub Action (optional Pro/Team/Org tiers)](https://github.com/Liebreich-Software/zerosqlite)
 
 ## encryption and decryption
 
