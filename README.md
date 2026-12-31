@@ -67,6 +67,7 @@
 * [sqlalchemy/sqlalchemy: The Database Toolkit for Python](https://github.com/sqlalchemy/sqlalchemy)
 * [stephencelis/SQLite.swift: A type-safe, Swift-language layer over SQLite3.](https://github.com/stephencelis/SQLite.swift)
 * [diesel-rs/diesel: A safe, extensible ORM and Query Builder for Rust](https://github.com/diesel-rs/diesel)
+* [elcoosp/clot: Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations](https://github.com/elcoosp/clot)
 
 ## internals
 
