@@ -67,6 +67,7 @@
 * [sqlalchemy/sqlalchemy: The Database Toolkit for Python](https://github.com/sqlalchemy/sqlalchemy)
 * [stephencelis/SQLite.swift: A type-safe, Swift-language layer over SQLite3.](https://github.com/stephencelis/SQLite.swift)
 * [diesel-rs/diesel: A safe, extensible ORM and Query Builder for Rust](https://github.com/diesel-rs/diesel)
+* [vovanmix-oss/sqlitedict-async: Asyncio SQLite key-value dictionary store for Python with WAL mode and pluggable JSON/msgpack serialization](https://github.com/vovanmix-oss/sqlitedict-async)
 
 ## internals
 
